@@ -1,13 +1,13 @@
 {
-  "version": "4.6.9",
-  "notes": "# Duou-Switch 4.6.9\n\n重点修复 Gemini / Antigravity 生成速度统计异常，全面升级用量性能、安全防护与多 Agent 日常体验：\n\n- **用量统计修复与增强**：修复 Gemini / Antigravity 请求日志中 `tok/s` 速度虚高的问题；在供应商与模型统计表新增「缓存命中率」列，补齐 Codex 缓存写入统计、模型前缀去重与单趟中位数计算；新增 WorkBuddy 企业无限额度、小米 MiMo 余额/Token Plan、Antigravity T3 Code / 独立 ACP 会话发现，以及 Gemini 会话去重与 Oh My Pi Windows PowerShell 恢复命令。\n- **性能与稳定性提升**：数据库启用 SQLite WAL 模式并增加代理热路径只读缓存，会话用量扫描并发共享游标快照，隐私过滤器切换至 Aho-Corasick 匹配，应用页工具版本探测并发离主线程执行，大幅降低响应延迟。\n- **代理协议与 Agent 兼容修复**：支持 GPT-6.2 Sol/Astra 提示词缓存前缀、Codex 官方模型推理档位覆盖、原生 Responses 并行工具调用重排、Mistral 分段思考解析与同名工具消歧；为流式 SSE 解析和用量收集增加 64 MiB 内存边界；修复 DeepSeek Harness 推理档位键规范化、OpenCode v2 历史会话衔接，以及 Windows 端 Codex Desktop MSIX 内置 CLI 自动回退发现。\n- **授权中心、托盘与交互改进**：授权中心按侧栏应用显示设置自动隐藏对应账号卡；系统托盘在供应商副标题展示已登录官方账号并支持 xAI OAuth 实时额度；API Key 输入框新增一键复制按钮，设置页支持可选备份目录体积上限并自动清理残留 sidecar/临时文件；修复多窗口/低分辨率窗口状态恢复、编辑冲突隔离与 Skills 归档/重链提示。\n- **安全加固**：全面收紧 SQL 导入校验（禁用 Trigger/View、限制体积与超时）、通配监听 Host DNS 重绑定防护、QuickJS 用量脚本 SSRF/内存隔离及 MCP 深链导入校验。\n\n[国内下载](https://cnb.cool/duoutech/duou-switch/-/releases/latest/download/Duou-Switch_x64-setup.exe) · [GitHub 下载](https://github.com/DuouTech/duou-switch-releases/releases/latest/download/Duou-Switch_x64-setup.exe)\n",
-  "pub_date": "2026-11-24T09:26:32.716Z",
+  "version": "4.7.0",
+  "notes": "# Duou-Switch 4.7.0\n\n全面同步上游至 CC Switch v4.0.51 适用更新，升级 Antigravity 原生登录与切换式网关、Copilot VS Code 同步与 Fusion Auto、WebDAV/S3 加密云备份，以及多项代理性能、用量交互与 Windows 体验修复：\n\n- **Antigravity 与 Copilot 升级**：Antigravity 全面切换至原生登录（支持应用内 `agy acp --login` 回调与桌面版同步）及 `agy /usage` 查额度；第三方供应商升级为 Enterprise Gateway 切换式管理（保留保存不自动启用与配置所有权），支持直连 Gemini 4 思考等级、图片输入、Orca 会话与历史原生库用量补回。新增 Copilot CLI 一键同步到 VS Code Copilot 插件，路由模式支持 Copilot Fusion Auto 自动选模型。\n- **代理协议、模型定价与用量交互**：优化 GPT-6.2 提示词缓存、Claude 原生上游连接复用与思考块保留；新增 Codex 按模型工具模式、Chat 思考开关字段与每模型 Fast/Lite，Claude Desktop 新增完整 URL 与自定义请求头/请求体；系统代理断开自动重建重试。补齐 GLM-5.4 / MiniMax-M4 定价并恢复到期促销价；用量热力图支持点击单日与 Shift 区间原地查看明细，模型/供应商统计表支持点击表头排序，新增泰铢（THB）。\n- **授权中心、托盘、Skills 与性能优化**：授权中心新增「自动查询额度」开关并支持手动刷新单个/全部账号，修复 WorkBuddy 5.12.1 进程识别，Claude 切卡使用 Windows DPAPI 保护未收录登录。托盘与设置统一覆盖全部 14 个应用并补齐自定义配置目录与右侧快速跳转。Skills 支持仓库缓存、三页签统一与 Windows 目录联接（免管理员权限）。按需加载语言包与托盘用量，大幅缩小托盘首屏脚本体积。\n- **安全加固与 Windows 修复**：新增 WebDAV / S3 可选 AES-256-GCM 客户端加密与断连重试；升级 `webpki-roots` / `quinn` 修复已知安全漏洞，加固备份文件名、CONNECT 代理、深链接与 64 MiB SSE 上限；适配 1080p 高缩放最小窗口高度、修复含空格/括号路径安装工具及中文 ID 终端启动问题。\n\n[国内下载](https://cnb.cool/duoutech/duou-switch/-/releases/latest/download/Duou-Switch_x64-setup.exe) · [GitHub 下载](https://github.com/DuouTech/duou-switch-releases/releases/latest/download/Duou-Switch_x64-setup.exe)\n",
+  "pub_date": "2026-12-10T11:47:53.165Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/DuouTech/duou-switch-releases/releases/download/v4.6.9/Duou-Switch_4.6.9_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZlVpM1pvcEVqTU1EVnM0dVpQbUZNRFdRSk54WW16OEpZRlRUSDdZSHU2N2cvNEtCN3FoQUpVOXA4djhTdkUwVkMwTTl0cmI3U2Vwa3o3U01odkVtcTJDMnNpUEFvN1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTExMjg1CWZpbGU6RHVvdS1Td2l0Y2hfNC42LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuNi45CldMOUZTTHVMVDNPdWdSN3R3bnR3UnU1VklpZ1ZLNWltejREZElMbHNzeXl6a1VQL1hobkRjZ25FdTFBTWltR0pwWDJHNXJQdXVhdzFxZWwzdGVJZEF3PT0K",
-      "sha256": "bbf05058f2e1b0ddfde0f1560ca79c6da873dfa1325c0392a2347be0471ec7ba",
-      "size": 15932718
+      "url": "https://github.com/DuouTech/duou-switch-releases/releases/download/v4.7.0/Duou-Switch_4.7.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZlVpM1pvcEVqTUo0OTVzQnBXV1pMZWFlRlg1QUNudHlRTGoyUmEyZHFBQWlSQW1QZFIrTEwrZUlFWkJFaGNLSVEraDhIcm9ITnNuWDlBdzR6NUUxajlKTUlrTDdxdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyNjA1CWZpbGU6RHVvdS1Td2l0Y2hfNC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuNy4wCnhoVDg0eitnREwrM2lSbEJXeHUxSnRJWkw5c3VaNFNkWVF0SkFvSmZZOFN2K1Nwbms4VWRNQ0xtK2NXbUJVeTZIdndDcE1GSVdZWCszUDBsV1pnaURnPT0K",
+      "sha256": "e49eb6e60694a241a6a6f633cece006ad76c784b4b0e56e9c9bbf5df308bd787",
+      "size": 16432144
     }
   }
 }
