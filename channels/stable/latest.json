@@ -1,13 +1,13 @@
 {
-  "version": "4.7.0",
-  "notes": "# Duou-Switch 4.7.0\n\n全面同步上游至 CC Switch v4.0.51 适用更新，升级 Antigravity 原生登录与切换式网关、Copilot VS Code 同步与 Fusion Auto、WebDAV/S3 加密云备份，以及多项代理性能、用量交互与 Windows 体验修复：\n\n- **Antigravity 与 Copilot 升级**：Antigravity 全面切换至原生登录（支持应用内 `agy acp --login` 回调与桌面版同步）及 `agy /usage` 查额度；第三方供应商升级为 Enterprise Gateway 切换式管理（保留保存不自动启用与配置所有权），支持直连 Gemini 4 思考等级、图片输入、Orca 会话与历史原生库用量补回。新增 Copilot CLI 一键同步到 VS Code Copilot 插件，路由模式支持 Copilot Fusion Auto 自动选模型。\n- **代理协议、模型定价与用量交互**：优化 GPT-6.2 提示词缓存、Claude 原生上游连接复用与思考块保留；新增 Codex 按模型工具模式、Chat 思考开关字段与每模型 Fast/Lite，Claude Desktop 新增完整 URL 与自定义请求头/请求体；系统代理断开自动重建重试。补齐 GLM-5.4 / MiniMax-M4 定价并恢复到期促销价；用量热力图支持点击单日与 Shift 区间原地查看明细，模型/供应商统计表支持点击表头排序，新增泰铢（THB）。\n- **授权中心、托盘、Skills 与性能优化**：授权中心新增「自动查询额度」开关并支持手动刷新单个/全部账号，修复 WorkBuddy 5.12.1 进程识别，Claude 切卡使用 Windows DPAPI 保护未收录登录。托盘与设置统一覆盖全部 14 个应用并补齐自定义配置目录与右侧快速跳转。Skills 支持仓库缓存、三页签统一与 Windows 目录联接（免管理员权限）。按需加载语言包与托盘用量，大幅缩小托盘首屏脚本体积。\n- **安全加固与 Windows 修复**：新增 WebDAV / S3 可选 AES-256-GCM 客户端加密与断连重试；升级 `webpki-roots` / `quinn` 修复已知安全漏洞，加固备份文件名、CONNECT 代理、深链接与 64 MiB SSE 上限；适配 1080p 高缩放最小窗口高度、修复含空格/括号路径安装工具及中文 ID 终端启动问题。\n\n[国内下载](https://cnb.cool/duoutech/duou-switch/-/releases/latest/download/Duou-Switch_x64-setup.exe) · [GitHub 下载](https://github.com/DuouTech/duou-switch-releases/releases/latest/download/Duou-Switch_x64-setup.exe)\n",
-  "pub_date": "2026-12-10T11:47:53.165Z",
+  "version": "4.8.0",
+  "notes": "# Duou-Switch 4.8.0 · Windows x64\n\n- **账号与额度**　Codex、Claude Code、Antigravity 和 Copilot CLI 可按官方账号分别显示卡片。已绑定的卡片不会改用其他账号。额度条新增时间刻度，方便对照本周期的消耗进度。兼容 WorkBuddy 5.13 登录目录。\n- **用量估算**　补齐 GPT-6.3 Astra、Claude Mythos 5.2 和 Qwen4 35B A3B 的单价。修正 Codex Fast 和长上下文费用估算，保留手动价格及删除记录。\n- **Codex 续聊**　切换配置时保留自定义供应商标识，方便继续原有会话。切换 ChatGPT 账号或工作区后，侧栏项目分组可能不同。统一会话历史不会跨账号复制项目。\n- **本机工具**　可选择导入已发现的 MCP 服务，保留 Codex 自管工具。改进 OpenCode 配置、Windows 技能目录及 Scoop 更新。\n- **请求兼容**　支持按卡片设置上游流式模式，改进 Claude、Codex 和 Grok Build 的响应处理。\n\n安装包适用于 Windows x64 当前用户。升级前请退出正在使用的本地路由。新增配置仍需手动启用。用量金额是 API 等价估算，实际费用以服务方账单为准。\n\n[GitHub 下载](https://github.com/DuouTech/duou-switch-releases/releases/download/v4.8.0/Duou-Switch_4.8.0_x64-setup.exe) · [国内下载](https://cnb.cool/duoutech/duou-switch/-/releases/download/v4.8.0/Duou-Switch_4.8.0_x64-setup.exe)\n",
+  "pub_date": "2026-12-12T17:43:24.799Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/DuouTech/duou-switch-releases/releases/download/v4.7.0/Duou-Switch_4.7.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZlVpM1pvcEVqTUo0OTVzQnBXV1pMZWFlRlg1QUNudHlRTGoyUmEyZHFBQWlSQW1QZFIrTEwrZUlFWkJFaGNLSVEraDhIcm9ITnNuWDlBdzR6NUUxajlKTUlrTDdxdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyNjA1CWZpbGU6RHVvdS1Td2l0Y2hfNC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuNy4wCnhoVDg0eitnREwrM2lSbEJXeHUxSnRJWkw5c3VaNFNkWVF0SkFvSmZZOFN2K1Nwbms4VWRNQ0xtK2NXbUJVeTZIdndDcE1GSVdZWCszUDBsV1pnaURnPT0K",
-      "sha256": "e49eb6e60694a241a6a6f633cece006ad76c784b4b0e56e9c9bbf5df308bd787",
-      "size": 16432144
+      "url": "https://github.com/DuouTech/duou-switch-releases/releases/download/v4.8.0/Duou-Switch_4.8.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZlVpM1pvcEVqTUNjYnhKd3QzdkdOM0Jud1NhbGFJNDNENU8yenplNHVqL0U5aWYvNmppMEgrZUlINWhVUjV6N1lJcURwYTF3akJ6YmJGblNLbW9PdnVHNUZTeU1GS1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk3MzU5CWZpbGU6RHVvdS1Td2l0Y2hfNC44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuOC4wCkxXTUZncXQzRmVnWlBPSjE5NGZUL0pMaGYzYkg2MmsvNWRRYytpczJ4VVFlM01vdSsvV2E4M3l5Wis2S2RpREowSzFOUllWS0szL0JHOVNYVWxTb0JBPT0K",
+      "sha256": "6f5fa6155a6fb78802023d1cda837bbd9d3cca99ace322e6cfee81144aa64618",
+      "size": 16564431
     }
   }
 }
