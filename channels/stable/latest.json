@@ -1,13 +1,13 @@
 {
-  "version": "4.8.0",
-  "notes": "# Duou-Switch 4.8.0 · Windows x64\n\n- **账号与额度**　Codex、Claude Code、Antigravity 和 Copilot CLI 可按官方账号分别显示卡片。已绑定的卡片不会改用其他账号。额度条新增时间刻度，方便对照本周期的消耗进度。兼容 WorkBuddy 5.13 登录目录。\n- **用量估算**　补齐 GPT-6.3 Astra、Claude Mythos 5.2 和 Qwen4 35B A3B 的单价。修正 Codex Fast 和长上下文费用估算，保留手动价格及删除记录。\n- **Codex 续聊**　切换配置时保留自定义供应商标识，方便继续原有会话。切换 ChatGPT 账号或工作区后，侧栏项目分组可能不同。统一会话历史不会跨账号复制项目。\n- **本机工具**　可选择导入已发现的 MCP 服务，保留 Codex 自管工具。改进 OpenCode 配置、Windows 技能目录及 Scoop 更新。\n- **请求兼容**　支持按卡片设置上游流式模式，改进 Claude、Codex 和 Grok Build 的响应处理。\n\n安装包适用于 Windows x64 当前用户。升级前请退出正在使用的本地路由。新增配置仍需手动启用。用量金额是 API 等价估算，实际费用以服务方账单为准。\n\n[GitHub 下载](https://github.com/DuouTech/duou-switch-releases/releases/download/v4.8.0/Duou-Switch_4.8.0_x64-setup.exe) · [国内下载](https://cnb.cool/duoutech/duou-switch/-/releases/download/v4.8.0/Duou-Switch_4.8.0_x64-setup.exe)\n",
-  "pub_date": "2026-12-12T17:43:24.799Z",
+  "version": "4.9.0",
+  "notes": "# Duou-Switch 4.9.0 · Windows x64\n\n- **账号与额度**　授权中心可拖动排序、隐藏分组和恢复默认。兼容 Antigravity 新旧登录，托盘可查看 Claude Code 和 Claude Desktop 中绑定的 Codex 账号额度。\n- **安装管理**　按渠道查看安装方式。检测到多份 CLI 时，可为支持的工具指定应用内部使用的版本，不改终端 PATH。\n- **配置与启动**　修复快速修改设置时前一个选项被覆盖、旧路由表空值导致升级失败和静默启动隐藏导入窗口的问题。表单可同时提示多处错误，支持粘贴带模型列表的 OpenCode V1 配置。\n- **会话与用量**　修正 Antigravity 分支会话重复统计、Pi 请求耗时及部分模型别名的计价。侧栏进入会话默认查看全部应用，同仓同名技能会标明路径。\n- **模型兼容**　改进 Codex 模型列表缓存、音频附件、持续模式和网页搜索兼容，修复 Claude 重复拼接地址及部分 DeepSeek 多轮对话报错。\n\n适用于 Windows x64 当前用户。升级前请退出本地路由。新增配置仍需手动启用。用量金额为 API 等价估算，实际费用以服务方账单为准。\n\n[GitHub 下载](https://github.com/DuouTech/duou-switch-releases/releases/download/v4.9.0/Duou-Switch_4.9.0_x64-setup.exe) · [国内下载](https://cnb.cool/duoutech/duou-switch/-/releases/download/v4.9.0/Duou-Switch_4.9.0_x64-setup.exe)\n",
+  "pub_date": "2026-12-15T09:38:35.944Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/DuouTech/duou-switch-releases/releases/download/v4.8.0/Duou-Switch_4.8.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZlVpM1pvcEVqTUNjYnhKd3QzdkdOM0Jud1NhbGFJNDNENU8yenplNHVqL0U5aWYvNmppMEgrZUlINWhVUjV6N1lJcURwYTF3akJ6YmJGblNLbW9PdnVHNUZTeU1GS1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk3MzU5CWZpbGU6RHVvdS1Td2l0Y2hfNC44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuOC4wCkxXTUZncXQzRmVnWlBPSjE5NGZUL0pMaGYzYkg2MmsvNWRRYytpczJ4VVFlM01vdSsvV2E4M3l5Wis2S2RpREowSzFOUllWS0szL0JHOVNYVWxTb0JBPT0K",
-      "sha256": "6f5fa6155a6fb78802023d1cda837bbd9d3cca99ace322e6cfee81144aa64618",
-      "size": 16564431
+      "url": "https://github.com/DuouTech/duou-switch-releases/releases/download/v4.9.0/Duou-Switch_4.9.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZlVpM1pvcEVqTUgyeG1vNTFJejhBTkVZNzc5bjJmd3RHQU13R2t6TXRqcGxJY3ZjbHdpN3NjeFQ1cVVTZ2I2NWs0cFYxWEtvclB4aXdDTURrMVR3WVNtVGk5RGl2Y3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3NTEzCWZpbGU6RHVvdS1Td2l0Y2hfNC45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuOS4wCjNJMHpxcGpyZG5GTFJmazhNQktKNzQrRHFrV1J2T01GbEltYzBHcmhuc3ZKaktjZkU2RVFpRXlHY2lyT0tuYmY5c1kzRFNkSVR3L0hOSjhHcFVWYkRBPT0K",
+      "sha256": "44f5640519d63f38aa7afca058343f6408d5b733fa7abe026ce78a6d01356204",
+      "size": 16801458
     }
   }
 }
